@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Depo</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+  body {
+    background: linear-gradient(135deg, #e8f5e9, #e3f2fd);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    padding: 40px 0;
+  }
+
+  .container {
+    background-color: #ffffffd9;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    padding: 50px;
+  }
+
+  .title {
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 45px;
+    color: #1b5e20;
+    letter-spacing: 0.5px;
+  }
+
+  .product-card {
+    border-radius: 20px;
+    background-color: #fdfdfd;
+    border: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+    transition: all 0.3s ease-in-out;
+  }
+
+  .product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(76, 175, 80, 0.3);
+  }
+
+  .critical {
+    background: linear-gradient(135deg, #fdecea, #fff5f5);
+    border-left: 5px solid #e53935 !important;
+  }
+
+  .product-stock {
+    font-weight: bold;
+    color: #2e7d32;
+  }
+
+  .card-title {
+    font-weight: 600;
+  }
+
+  .critical-section {
+    margin-top: 70px;
+  }
+
+  .table-critical {
+    border-radius: 15px;
+    overflow: hidden;
+    border: none;
+  }
+
+  .table-critical thead {
+    background: linear-gradient(135deg, #43a047, #1b5e20);
+    color: white;
+    border-bottom: none;
+  }
+
+  .table-critical tbody tr:nth-child(odd) {
+    background-color: #f9f9f9;
+  }
+
+  .table-critical tbody tr:nth-child(even) {
+    background-color: #ffffff;
+  }
+
+  .table-critical tbody tr:hover {
+    background-color: #e8f5e9;
+    transition: all 0.2s ease;
+  }
+
+  .table-critical .badge {
+    font-size: 0.85rem;
+    padding: 0.5em 0.9em;
+    border-radius: 8px;
+  }
+
+  .btn-warning {
+    background: linear-gradient(135deg, #ffb300, #ffa000);
+    border: none;
+    color: white;
+    font-weight: 600;
+  }
+
+  .btn-warning:hover {
+    background: linear-gradient(135deg, #ffa000, #ff8f00);
+  }
+
+  .btn-secondary[disabled] {
+    background-color: #bdbdbd !important;
+    color: #fff;
+    border: none;
+  }
+
+  .logout-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+  }
+
+  .logout-container button {
+    background: linear-gradient(135deg, #e53935, #b71c1c);
+    border: none;
+    color: white;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+  }
+
+  .logout-container button:hover {
+    background: linear-gradient(135deg, #b71c1c, #7f0000);
+    transform: translateY(-2px);
+  }
+
+  .alert {
+    border-radius: 12px;
+    font-weight: 500;
+  }
+
+  .alert-success {
+    background: #e8f5e9;
+    color: #2e7d32;
+    border: 1px solid #c8e6c9;
+  }
+
+  .alert-danger {
+    background: #ffebee;
+    color: #c62828;
+    border: 1px solid #ffcdd2;
+  }
+
+  .alert-info {
+    background: #e3f2fd;
+    color: #1565c0;
+    border: 1px solid #bbdefb;
+  }
+</style>
+
+</head>
+<body>
+
+<div class="container">
+  <h2 class="title">İçecekler ve Kasa Önü Ürünler Stok Takibi</h2>
+
+  {% if messages %}
+    <div class="mb-4">
+      {% for message in messages %}
+        <div class="alert 
+          {% if message.tags == 'success' %}alert-success
+          {% elif message.tags == 'error' %}alert-danger
+          {% else %}alert-info{% endif %}
+          alert-dismissible fade show" role="alert">
+          {{ message }}
+          <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Kapat"></button>
+        </div>
+      {% endfor %}
+    </div>
+  {% endif %}
+
+  <!-- 🔹 Ürün Kartları -->
+  <div class="row g-4">
+    {% for product in products %}
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card product-card h-100 {% if product.stock < 50 %}critical{% endif %}">
+        <div class="card-body text-center">
+          <h5 class="card-title text-success">{{ product.brand }} {{ product.name }}</h5>
+          <p class="card-text text-muted">{{ product.flavour }}</p>
+          <p class="product-stock">Stok: {{ product.stock }}</p>
+          {% if product.stock < 50 %}
+            <p class="text-danger fw-bold">Kritik Stok!</p>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+    {% empty %}
+    <p class="text-center text-muted">Henüz ürün bulunamadı.</p>
+    {% endfor %}
+  </div>
+
+  <!-- Kritik Stok Tablosu -->
+  {% if critical_products %}
+  <div class="critical-section">
+    <h3 class="mt-5 text-center text-danger fw-bold">Kritik Stoktaki Ürünler</h3>
+    <div class="table-responsive mt-4">
+      <table class="table table-hover table-critical align-middle text-center">
+        <thead>
+          <tr>
+            <th>Marka</th>
+            <th>Ürün Adı</th>
+            <th>Aroma</th>
+            <th>Stok</th>
+            <th>Durum</th>
+            <th>İşlem</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for product in critical_products %}
+          <tr>
+            <td class="fw-semibold">{{ product.brand }}</td>
+            <td>{{ product.name }}</td>
+            <td>{{ product.flavour }}</td>
+            <td class="fw-bold text-danger">{{ product.stock }}</td>
+            <td>
+              {% if product.status == 'Bildirildi' %}
+                <span class="badge bg-success">Bildirildi</span>
+              {% elif product.status == 'Onaylandı' %}
+                <span class="badge bg-primary">Onaylandı</span>
+              {% else %}
+                <span class="badge bg-danger">Beklemede</span>
+              {% endif %}
+            </td>
+            <td>
+              {% if product.status == 'Bildirilmedi' %}
+                <form method="post" action="{% url 'notify_to_manager' product.id %}">
+                  {% csrf_token %}
+                  <button type="submit" class="btn btn-warning btn-sm">Bildir</button>
+                </form>
+              {% else %}
+                <button class="btn btn-secondary btn-sm" disabled>{{ product.status }}</button>
+              {% endif %}
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+  {% endif %}
+
+  <!-- Çıkış Yap -->
+  <div class="logout-container">
+    <form method="post" action="{% url 'logout' %}">
+      {% csrf_token %}
+      <button type="submit" class="btn btn-danger px-5 py-2 rounded-3">
+Çıkış Yap</button>
+    </form>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

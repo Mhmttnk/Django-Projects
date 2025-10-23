@@ -1,0 +1,68 @@
+category,name,brand,flavour,price,stock
+İçecekler,Su,Erikli,Klasik,10,100
+İçecekler,Su,Damla,Klasik,10,150
+İçecekler,Su,Hayat,Klasik,15,250
+İçecekler,Soda,Kızılay,Sade,20,200
+İçecekler,Soda,Kızılay,Limonlu,25,175
+İçecekler,Soda,Kızılay,Karpuzlu,25,175
+İçecekler,Soda,Kızılay,Çilekli,25,175
+İçecekler,Soda,Kızılay,Mangolu,25,175
+İçecekler,Soda,Kızılay,Mandalinalı,25,175
+İçecekler,Soda,Beypazarı,Sade,25,200
+İçecekler,Soda,Beypazarı,Limonlu,30,175
+İçecekler,Soda,Beypazarı,Karpuzlu,30,175
+İçecekler,Soda,Beypazarı,Çilekli,30,175
+İçecekler,Soda,Beypazarı,Mangolu,30,175
+İçecekler,Soda,Beypazarı,Mandalinalı,30,175
+İçecekler,Soğuk Çay,Lipton,Limonlu,45,150
+İçecekler,Soğuk Çay,Lipton,Karpuzlu,45,150
+İçecekler,Soğuk Çay,Lipton,Mangolu,45,150
+İçecekler,Soğuk Çay,Lipton,Şeftalili,45,150
+İçecekler,Soğuk Çay,Fuse Tea,Limonlu,50,150
+İçecekler,Soğuk Çay,Fuse Tea,Karpuzlu,50,150
+İçecekler,Soğuk Çay,Fuse Tea,Mangolu,50,150
+İçecekler,Soğuk Çay,Fuse Tea,Şeftalili,50,150
+İçecekler,Gazlı İçecek,Coca Cola,Klasik,50,125
+İçecekler,Gazlı İçecek,Cola Turca,Klasik,50,125
+İçecekler,Gazlı İçecek,Sarıyer,Kola,50,125
+İçecekler,Gazlı İçecek,Fanta,Klasik,50,125
+İçecekler,Gazlı İçecek,Sarıyer,Portakal,50,125
+İçecekler,Gazlı İçecek,Çamlıca,Portakal,50,125
+İçecekler,Gazlı İçecek,Niğde Gazozu,Klasik,50,125
+İçecekler,Gazlı İçecek,Çamlıca,Klasik,50,125
+İçecekler,Enerji İçeceği,Redbull,Klasik,55,75
+İçecekler,Enerji İçeceği,Redbull,Ahududulu,55,75
+İçecekler,Enerji İçeceği,Redbull,Hindistan Cevizli,55,75
+İçecekler,Enerji İçeceği,Redbull,Şeftalili,55,75
+İçecekler,Enerji İçeceği,Redbull,Kayısılı,55,75
+İçecekler,Meyve Suyu,Cappy,Şeftalili,35,250
+İçecekler,Meyve Suyu,Cappy,Kayısılı,35,250
+İçecekler,Meyve Suyu,Cappy,Elmalı,35,250
+İçecekler,Meyve Suyu,Cappy,Karışık,35,250
+İçecekler,Meyve Suyu,Cappy,Vişne,35,250
+İçecekler,Meyve Suyu,Dimes,Şeftalili,40,250
+İçecekler,Meyve Suyu,Dimes,Kayısılı,40,250
+İçecekler,Meyve Suyu,Dimes,Elmalı,40,250
+İçecekler,Meyve Suyu,Dimes,Karışık,40,250
+Kasa Önü Ürünler,Protein Bar,Fellas,Hindistan Cevizli,50,50
+Kasa Önü Ürünler,Protein Bar,Fellas,Fıstıklı,50,50
+Kasa Önü Ürünler,Protein Bar,Fellas,Meyveli,50,50
+Kasa Önü Ürünler,Protein Bar,Fellas,Fındıklı,50,50
+Kasa Önü Ürünler,Çikolata,Albeni,Sütlü,45,275
+Kasa Önü Ürünler,Çikolata,Caramio,Sütlü,45,275
+Kasa Önü Ürünler,Çikolata,Karam,Bitter Çikolatalı,50,275
+Kasa Önü Ürünler,Çikolata,Tadalle,Klasik,50,275
+Kasa Önü Ürünler,Çikolata,Gofrik,Fıstıklı,50,275
+Kasa Önü Ürünler,Çikolata,Dido,Klasik,50,275
+Kasa Önü Ürünler,Sakız,Falım,Sade,25,75
+Kasa Önü Ürünler,Sakız,Falım,Çilekli,30,75
+Kasa Önü Ürünler,Sakız,Falım,Şeftali,30,75
+Kasa Önü Ürünler,Sakız,Falım,Naneli,30,75
+Kasa Önü Ürünler,Sakız,Falım,Orman Meyveli,30,75
+Kasa Önü Ürünler,Sakız,Falım,Karpuzlu,30,75
+Kasa Önü Ürünler,Sakız,First,Sade,30,75
+Kasa Önü Ürünler,Sakız,First,Çilekli,35,75
+Kasa Önü Ürünler,Sakız,First,Şeftali,35,75
+Kasa Önü Ürünler,Sakız,First,Naneli,35,75
+Kasa Önü Ürünler,Sakız,First,Orman Meyveli,35,75
+Kasa Önü Ürünler,Sakız,First,Karpuzlu,35,75
