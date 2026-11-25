@@ -1,0 +1,14 @@
+brand,model,segment,fuel,gear,daily_price,city,branch
+Renault,Clio,B,Benzin,Manuel,1250,Ankara,Kızılay
+Ford,Tourneo Courier,Hafif Ticari,Dizel,Manuel,1450,Ankara,Kızılay
+Fiat,Egea,C,Dizel,Manuel,1500,Ankara,Çankaya
+Renault,Kangoo,Hafif Ticari,Benzin,Otomatik,1650,İzmir,Alsancak
+Renault,Megane,C,Dizel,Otomatik,1850,İstanbul,Kadıköy
+Ford,Focus,C,Dizel,Otomatik,1950,İstanbul,Beşiktaş
+Toyota,Corolla,C,Hibrit,Otomatik,2050,Ankara,Çankaya
+Audi,A3,C,Benzin,Manuel,2750,İstanbul,Beşiktaş
+Peugeot,3008,C-SUV,Dizel,Otomatik,2950,İstanbul,Kadıköy
+Hyundai,Tucson,C-SUV,Hibrit,Otomatik,3150,İstanbul,Beşiktaş
+BMW,3 Serisi,D,Dizel,Otomatik,3600,İstanbul,Kadıköy
+Mercedes,C180,D,Dizel,Otomatik,3850,İzmir,Alsancak
+Volvo,XC90,E-SUV,Mild-Hibrit,Otomatik,5500,Ankara,Çankaya

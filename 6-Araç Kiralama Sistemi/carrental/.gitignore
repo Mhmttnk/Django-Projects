@@ -1,0 +1,14 @@
+# Sanal Ortam ve Python Önbellekleri
+mvenv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE ve Sistem Dosyaları
+.vscode/
+.idea/
+.DS_Store
+
+# Ortam Değişkenleri
+.env
